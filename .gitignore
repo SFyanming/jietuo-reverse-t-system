@@ -1,0 +1,35 @@
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 运行缓存 / 生成物
+__pycache__/
+*.pyc
+*.pyo
+cache/
+stocks_cache.json
+reports/
+log.txt
+*.log
+monitor.log
+
+# 学员数据与私密凭据（绝不入库）
+watchlist.json
+watchlist.json.tmp
+pushplus_token.txt
+.fuyao_key
+*.env
+.env
+mirror.env
+
+# 备份 / 截图 / 临时
+*.bak
+*.bak.*
+_bak_*/
+_shots/
+_live/
+*.png.bak
+.DS_Store
+._*
+*.swp
